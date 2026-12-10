@@ -1,0 +1,7 @@
+.product_container {
+  width: 100%;
+  /* background-color: green; */
+  justify-content: space-around;
+  display: flex;
+  flex-wrap: wrap;
+}
